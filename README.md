@@ -87,4 +87,5 @@ in private repositories.
 ## Contact
 
 - Location: Guatemala
-- LinkedIn: [Perfil] (www.linkedin.com/in/jose-adolfo-gomez-7278083a7)
+- LinkedIn: [Perfil](https://www.linkedin.com/in/jose-adolfo-gomez-7278083a7)
+
