@@ -1,5 +1,5 @@
 
-# Adolfo Gómez
+# José Adolfo Gómez
 
 ### Senior Systems Analyst | Enterprise Software Development | Technical Leadership
 
@@ -87,4 +87,4 @@ in private repositories.
 ## Contact
 
 - Location: Guatemala
-- LinkedIn: www.linkedin.com/in/jose-adolfo-gomez-7278083a7
+- LinkedIn: [Perfil] (www.linkedin.com/in/jose-adolfo-gomez-7278083a7)
